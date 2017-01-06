@@ -35,3 +35,7 @@ maputnik --watch --file basic-v9.json
 **:video_camera: https://youtu.be/vCFsrwocE9s**
 
 [![Edit local Style JSON with Maputnik](https://j.gifs.com/JZK8yg.gif)](https://youtu.be/vCFsrwocE9s)
+
+## Other Resources
+
+- Using the Maputnik CLI with OpenMapTiles: http://openmaptiles.org/docs/style/maputnik/
