@@ -29,7 +29,7 @@ use Maputnik.
 maputnik --watch --file basic-v9.json
 ```
 
-## Video Tutorial
+## Video
 
 
 **:video_camera: https://youtu.be/vCFsrwocE9s**
