@@ -1,0 +1,1 @@
+![Maputnik Logo](https://raw.githubusercontent.com/maputnik/website/master/editor/img/maputnik.png)
