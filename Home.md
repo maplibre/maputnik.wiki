@@ -1,5 +1,10 @@
 The quickest way to get started is to watch the introduction how to design maps from scratch with Maputnik.
 
-**:video_camera: https://youtu.be/XoDh0gEnBQo**
+- :link: [Learn how to use the Maputnik CLI for local style development](https://github.com/maputnik/editor/wiki/Maputnik-CLI)
+- :link: [Understand and use Zoom Functions](https://github.com/maputnik/editor/wiki/Using-Zoom-Functions)
+- :link: [Add and Style GeoJSON files](https://github.com/maputnik/editor/wiki/Style-GeoJSON-Files)
+- :link: [Export and modify a style from Mapbox Studio to enable 3D buildings](https://github.com/maputnik/editor/wiki/Integrate-with-Mapbox-Studio)
+- **:video_camera: Desig a map from Scratch https://youtu.be/XoDh0gEnBQo**
+
 
 [![Design Map from Scratch](https://j.gifs.com/k5g8OJ.gif)](https://youtu.be/XoDh0gEnBQo)
