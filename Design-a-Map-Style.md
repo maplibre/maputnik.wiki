@@ -20,4 +20,4 @@ Once you've opened a new style you can modify the different layers and values.
 
 Once you are finished you can easily export your style directly to a Github Gist to share it with others or download the Mapbox GL JSON file.
 
-![Maputnik Export](media/export.png)
+![Maputnik Export](media/export_style.png)
