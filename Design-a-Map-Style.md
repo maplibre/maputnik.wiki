@@ -15,3 +15,9 @@ Click on *Open* to choose a publicly open licensed style to get started. I you c
 Once you've opened a new style you can modify the different layers and values.
 
 ![Maputnik Layout](media/layout.png)
+
+## Export Style
+
+Once you are finished you can easily export your style directly to a Github Gist to share it with others or download the Mapbox GL JSON file.
+
+![Maputnik Export](media/export.png)
