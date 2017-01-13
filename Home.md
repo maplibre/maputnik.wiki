@@ -1,5 +1,6 @@
 The quickest way to get started is to watch the introduction how to design maps from scratch with Maputnik.
 
+- :link: [Design a Map Style](https://github.com/maputnik/editor/wiki/Design-a-Map-Style)
 - :link: [Learn how to use the Maputnik CLI for local style development](https://github.com/maputnik/editor/wiki/Maputnik-CLI)
 - :link: [Understand and use Zoom Functions](https://github.com/maputnik/editor/wiki/Using-Zoom-Functions)
 - :link: [Add and Style GeoJSON files](https://github.com/maputnik/editor/wiki/Style-GeoJSON-Files)
