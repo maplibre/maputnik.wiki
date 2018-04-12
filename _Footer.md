@@ -1,1 +1,1 @@
-# **http://maputnik.com/editor**
+# **https://maputnik.github.io/editor/**
