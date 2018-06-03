@@ -9,3 +9,7 @@ The quickest way to get started is to watch the introduction how to design maps 
 
 
 [![Design Map from Scratch](https://j.gifs.com/k5g8OJ.gif)](https://youtu.be/XoDh0gEnBQo)
+
+## External links
+
+ - :link: [Design for the Color Impaired](http://colororacle.org/design.html)
