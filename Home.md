@@ -1,3 +1,5 @@
+Note: If you have an issue with Maputnik please see our [troubleshooting page](https://github.com/maputnik/editor/wiki/Troubleshooting)
+
 The quickest way to get started is to watch the introduction how to design maps from scratch with Maputnik.
 
 - :link: [Design a Map Style](https://github.com/maputnik/editor/wiki/Design-a-Map-Style)
