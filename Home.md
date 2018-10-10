@@ -12,6 +12,10 @@ The quickest way to get started is to watch the introduction how to design maps 
 
 [![Design Map from Scratch](https://j.gifs.com/k5g8OJ.gif)](https://youtu.be/XoDh0gEnBQo)
 
+## External tutorials
+
+ - [OS Open Zoomstack Masterclass](https://github.com/OrdnanceSurvey/GeoDataViz-Toolkit/tree/master/Workshops/OS%20Open%20Zoomstack%20Masterclass) - tutorial for 'OS Open Zoomstack' data source using Maputnik
+
 ## External links
 
  - :link: [Design for the Color Impaired](http://colororacle.org/design.html)
