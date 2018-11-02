@@ -1,4 +1,4 @@
-> :warning: Currently there is no CLI provided with the releases, [v1.0.1](https://github.com/maputnik/editor/releases/tag/v1.0.1) is the last release for which a CLI is available.
+> :warning: Currently there is no CLI provided with the releases, [v1.0.1](https://github.com/maputnik/editor/releases/tag/v1.0.1) was the last one.
 >
 > :question: For further information see [issue #360](https://github.com/maputnik/editor/issues/360).
 
