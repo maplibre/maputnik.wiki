@@ -1,3 +1,7 @@
+> :warning: Currently there is no CLI provided with the releases, [v1.0.1](https://github.com/maputnik/editor/releases/tag/v1.0.1) is the last release for which a CLI is available.
+>
+> :question: For further information see [issue #360](https://github.com/maputnik/editor/issues/360).
+
 The Maputnik CLI is a Golang based cross platform executable.
 This binary packages up the JavaScript and CSS and embeds it in the program for easy distribution. It also allows exposing a local style file and work on it both in Maputnik and with your favorite
 editor.
