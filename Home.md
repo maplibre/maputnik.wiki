@@ -5,7 +5,7 @@ The quickest way to get started is to watch the introduction how to design maps 
 - :link: [Design a Map Style](Design-a-Map-Style)
 - :link: [Learn how to use the Maputnik CLI for local style development](Maputnik-CLI)
 - :link: [Understand and use Zoom Functions](Using-Zoom-Functions)
-- :link: [Add and Style GeoJSON files](../Style-GeoJSON-Files)
+- :link: [Add and Style GeoJSON files](Style-GeoJSON-Files)
 - :link: [Export and modify a style from Mapbox Studio to enable 3D buildings](Integrate-with-Mapbox-Studio)
 - **:video_camera: Design a map from Scratch https://youtu.be/XoDh0gEnBQo**
 
