@@ -1,4 +1,4 @@
-To design your own map visit **https://maputnik.github.io/editor/** or download the [Maputnik CLI](https://github.com/maputnik/editor/wiki/Maputnik-CLI).
+To design your own map visit **https://maplibre.org/maputnik** or download the [Maputnik CLI](https://github.com/maputnik/editor/wiki/Maputnik-CLI).
 The quickest way to get started is to watch the introduction how to design maps from scratch with Maputnik.
 
 **:video_camera: https://youtu.be/XoDh0gEnBQo**
