@@ -1,6 +1,11 @@
 Note: If you have an issue with Maputnik please see our [troubleshooting page](Troubleshooting)
 
+Note: Maputnik is based on the MapLibre Style Spec in order to see everything you can define please visit [the style spec documentation](https://maplibre.org/maplibre-style-spec/).
+
 The quickest way to get started is to watch the introduction how to design maps from scratch with Maputnik.
+
+
+
 
 - :link: [Design a Map Style](Design-a-Map-Style)
 - :link: [Learn how to use the Maputnik CLI for local style development](Maputnik-CLI)
