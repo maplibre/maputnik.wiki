@@ -4,7 +4,9 @@ editor.
 
 ## Install
 
-You can get if from here: https://github.com/maplibre/maputnik/pkgs/container/maputnik. It is updated on every push to the main branch.
+You can get if from here: https://github.com/maplibre/maputnik/pkgs/container/maputnik. 
+
+It is updated on every push to the main branch.
 
 ## Usage
 
