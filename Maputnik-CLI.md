@@ -1,41 +1,19 @@
-The Maputnik CLI is a Golang based cross platform executable.
-This binary packages up the JavaScript and CSS and embeds it in the program for easy distribution. It also allows exposing a local style file and work on it both in Maputnik and with your favorite
+The Maputnik CLI is a Golang based cross platform executable packed in a docker container.
+This container packages up the JavaScript and CSS and embeds it in the program for easy distribution. It also allows exposing a local style file and work on it both in Maputnik and with your favorite
 editor.
 
 ## Install
 
-You can download a single binary for Linux, OSX or Windows from [the latest releases of **maputnik/editor**](https://github.com/maputnik/editor/releases/latest).
+You can get if from here: https://github.com/maplibre/maputnik/pkgs/container/maputnik. It is updated on every push to the main branch.
 
 ## Usage
 
-Simply start up a web server and access the Maputnik editor GUI at `localhost:8000`.
-
-```
-maputnik
-```
-
-Expose a local style file to Maputnik allowing the web based editor
-to save to the local filesystem.
-
-```
-maputnik --file basic-v9.json
-```
-
-Watch the local style for changes and inform the editor via web socket.
-This makes it possible to edit the style with a local text editor and still
-use Maputnik.
-
-```
-maputnik --watch --file basic-v9.json
-```
+See the readme part: https://github.com/maplibre/maputnik?tab=readme-ov-file#usage
 
 ## Video
 
+This video is a bit old, but most of it is still relevant.
 
 **:video_camera: https://youtu.be/vCFsrwocE9s**
 
 [![Edit local Style JSON with Maputnik](https://j.gifs.com/JZK8yg.gif)](https://youtu.be/vCFsrwocE9s)
-
-## Other Resources
-
-- Using the Maputnik CLI with OpenMapTiles: http://openmaptiles.org/docs/style/maputnik/
